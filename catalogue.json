@@ -51,14 +51,14 @@
   "prives": [
     {
       "id": "prive-d12d32da480a",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "date": "2027-01-01",
-      "fiche": "images/prive-d12d32da480a/fiche-c8698839.bin",
-      "empreinte": "c8698839f813f0f038eca87dbc29323ac84a6c80151148301e40c928ffa00b1c",
+      "fiche": "images/prive-d12d32da480a/fiche-0a5213ca.bin",
+      "empreinte": "0a5213cacab27183cbf494760cbd6494ba690511c652c030a0368726337bda4c",
       "fichier": {
-        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/prive-d12d32da480a-v0.10.0/prive-d12d32da480a-v0.10.0.zip",
-        "sha256": "b8062259c307b2753f92c00fe86fbb28b33d9ddc24e23de9be9fcd2038e429ad",
-        "taille": 95358029
+        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/prive-d12d32da480a-v0.10.1/prive-d12d32da480a-v0.10.1.zip",
+        "sha256": "12b7a6dd7a473e123e8f7ff70332b5c9a13e046316b93743972bb1d88b01b9c9",
+        "taille": 95606700
       }
     }
   ]
