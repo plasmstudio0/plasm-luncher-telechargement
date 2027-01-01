@@ -47,5 +47,19 @@
       },
       "date": "2026-12-30"
     }
+  ],
+  "prives": [
+    {
+      "id": "prive-d12d32da480a",
+      "version": "0.9.0",
+      "date": "2027-01-01",
+      "fiche": "images/prive-d12d32da480a/fiche-1bdff062.bin",
+      "empreinte": "1bdff062115c162e858b7a02ac2efd3554dd2587647c87389aa0dd6fd3befe89",
+      "fichier": {
+        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/prive-d12d32da480a-v0.9.0/prive-d12d32da480a-v0.9.0.zip",
+        "sha256": "aee10417c40a501fd8cd98929a8445a7a5cd3b3d4711e0d7f8d476cdeb06605e",
+        "taille": 51938700
+      }
+    }
   ]
 }
