@@ -1,64 +1,17 @@
 {
   "format": 1,
-  "jeux": [
-    {
-      "id": "test-boutique",
-      "nom": "Jeu test Boutique",
-      "version": "1.0.0",
-      "lancer": "Jeu.exe",
-      "resume": "Un petit jeu de cibles, à obtenir puis à installer.",
-      "description": "Touche un maximum de cibles en 30 secondes. Elles rétrécissent à chaque réussite, et un tir raté coûte un point.\n\nCe jeu sert à essayer le launcher : son affiche, ses textes et son installation.",
-      "nouveautes": "Première version.",
-      "genres": [
-        "Test"
-      ],
-      "couleur": "#d9472b",
-      "offert": false,
-      "couverture": "images/test-boutique/couverture-25ac7d81.png",
-      "banniere": "images/test-boutique/banniere-c2901676.png",
-      "captures": [],
-      "fichier": {
-        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/test-boutique-v1.0.0/test-boutique-v1.0.0.zip",
-        "sha256": "61e6ab430b4b8e432eedd829833cc04cc28fe4d80bb1a0e0126d1060bc1fd942",
-        "taille": 26942
-      },
-      "date": "2026-12-30"
-    },
-    {
-      "id": "test-bibliotheque",
-      "nom": "Jeu test Bibliothèque",
-      "version": "1.0.0",
-      "lancer": "Jeu.exe",
-      "resume": "Un petit jeu de cibles, offert à tout le monde.",
-      "description": "Touche un maximum de cibles en 30 secondes. Elles rétrécissent à chaque réussite, et un tir raté coûte un point.\n\nCe jeu sert à essayer le launcher : son affiche, ses textes et son installation.",
-      "nouveautes": "Première version.",
-      "genres": [
-        "Test"
-      ],
-      "couleur": "#2f6fb5",
-      "offert": true,
-      "couverture": "images/test-bibliotheque/couverture-d5bc04e2.png",
-      "banniere": "images/test-bibliotheque/banniere-dfa10ed9.png",
-      "captures": [],
-      "fichier": {
-        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/test-bibliotheque-v1.0.0/test-bibliotheque-v1.0.0.zip",
-        "sha256": "ee27dcdf8f9b27c017442aee7e92a924b29abbd8974c198f14dc91ff5fa924cb",
-        "taille": 26947
-      },
-      "date": "2026-12-30"
-    }
-  ],
+  "jeux": [],
   "prives": [
     {
       "id": "prive-d12d32da480a",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "date": "2027-01-01",
-      "fiche": "images/prive-d12d32da480a/fiche-8f6e8595.bin",
-      "empreinte": "8f6e859586102f8efcec2674361af07fa3e546331a02f8863403a8da44bbc6dd",
+      "fiche": "images/prive-d12d32da480a/fiche-ee85e0e8.bin",
+      "empreinte": "ee85e0e80aeca8336efc2f66eb5ca79345d139ffd894026c2c866a40a472a4a2",
       "fichier": {
-        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/prive-d12d32da480a-v0.11.0/prive-d12d32da480a-v0.11.0.zip",
-        "sha256": "95f6a75d294fb8d0b3d03f654b57eb4d2f66d3c7949ead30e14d8724832d0dc1",
-        "taille": 95607437
+        "url": "https://github.com/plasmstudio0/plasm-luncher-telechargement/releases/download/prive-d12d32da480a-v0.12.0/prive-d12d32da480a-v0.12.0.zip",
+        "sha256": "5649a740ab69b0bf905f38f729de2e585553815af01ddf2b89144757cecc358c",
+        "taille": 95622283
       }
     }
   ]
